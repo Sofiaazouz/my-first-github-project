@@ -1,2 +1,13 @@
-# my-first-github-project
-my first practical project to learn github
+# My First GitHub Project
+
+## About
+This is my first project on GitHub.
+
+## My Goals
+- Learn GitHub
+- Understand repositories
+- Learn how to manage files
+- Build practical projects
+
+## Author
+Safa
