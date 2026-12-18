@@ -1,8 +1,8 @@
 # My First GitHub Project
 
 ## About
-This is my first project on GitHub.
-
+## New Feature
+I am learning how to use branches.
 ## My Goals
 - Learn GitHub
 - Understand repositories
